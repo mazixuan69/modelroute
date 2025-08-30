@@ -1,0 +1,59 @@
+{
+	"date": "2025-08-23",
+	"api_key": [
+		"aaaa",
+		"bbbb"
+	],
+	"providers_list": [
+		"openrouter",
+		"modelscope"
+	],
+	"providers": {
+		"openrouter": {
+			"api_key": "sk-aaaa",
+			"api_base_url": "aaa.com",
+			"type": "OpenAI"
+		},
+		"modelscope": {
+			"api_key": "sk-bbbb",
+			"api_base_url": "bbb.com",
+			"type": "OpenAI"
+		}
+	},
+	"keys_data": {
+		"aaaa": {
+			"models_list": [
+				"qwen",
+				"deepseek-r1"
+			],
+			"models": {
+				"qwen": [
+					{"providers": "openrouter", "model_name": "Qwen/qwen-2.5:free", "type": "token", "limit": 100, "use": 0},
+					{"providers": "modelscope", "model_name": "Qwen_qwen/qwen-2.5", "type": "request", "limit": 2000, "use": 0}
+				],
+				"deepseek-r1": [
+					{"providers": "openrouter", "model_name": "Deepseek/deepseek-r1:free", "type": "token", "limit": 200000000, "use": 0},
+					{"providers": "modelscope", "model_name": "Deepseek_deepseek/deepseek-r1", "limit": "500request", "use": 0}
+				]
+			},
+			"type": "OpenAI"
+		},
+		"bbbb": {
+                        "models_list": [
+                                "kimi",
+                                "Gemini"
+                        ],
+                        "models": {
+                                "kimi": [
+                                        {"providers": "openrouter", "model_name": "Kimi/kimi-k2:free","type": "request",  "limit": 2000000, "use": 0},
+                                        {"providers": "modelscope", "model_name": "Kimi_kimi/kimi-k2", "type": "token",  "limit": 200000000, "use": 0}
+                                ],
+                                "Gemini": [
+                                        {"providers": "openrouter", "model_name": "Gemini/gemini:free", "type": "token",  "limit": 50000, "use": 0},
+                                        {"providers": "modelscope", "model_name": "Gemini_gemini/gemini", "type": "request",  "limit": 800000, "use": 0}
+                                ]
+                        },
+			"type": "OpenAI"
+                }
+	}
+}
